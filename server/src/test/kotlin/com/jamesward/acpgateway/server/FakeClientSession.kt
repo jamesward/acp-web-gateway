@@ -27,6 +27,7 @@ class FakeClientSession : ClientSession {
             Event.PromptResponseEvent(PromptResponse(stopReason = StopReason.END_TURN))
         )
     }
+    override suspend fun close(_meta: JsonElement?): CloseSessionResponse = CloseSessionResponse()
     override suspend fun cancel() {}
 
     override val modesSupported = false
