@@ -29,9 +29,9 @@ kotlin {
     sourceSets {
         wasmJsMain.dependencies {
             implementation(project(":shared"))
-            implementation("dev.kilua:kilua:0.0.32")
+            implementation("dev.kilua:kilua:0.0.34")
             implementation("dev.kilua:kilua-rpc-core:0.0.44")
-            implementation("dev.kilua:kilua-marked:0.0.32")
+            implementation("dev.kilua:kilua-marked:0.0.34")
             implementation("io.ktor:ktor-client-core:3.4.2")
             implementation("io.ktor:ktor-client-js-wasm-js:3.4.2")
             implementation(npm("html2canvas", "1.4.1"))
