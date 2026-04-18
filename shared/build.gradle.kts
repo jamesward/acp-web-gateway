@@ -24,7 +24,7 @@ kotlin {
 
     sourceSets {
         commonMain.dependencies {
-            implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.10.0")
+            implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.11.0")
             implementation("dev.kilua:kilua-rpc-ktor:$kiluaRpcVersion")
             api("io.github.z4kn4fein:semver:3.0.0")
         }
