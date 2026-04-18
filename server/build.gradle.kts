@@ -32,7 +32,7 @@ dependencies {
     testImplementation("io.ktor:ktor-server-test-host:$ktorVersion")
     testImplementation("io.ktor:ktor-client-cio:$ktorVersion")
     testImplementation("io.ktor:ktor-client-websockets:$ktorVersion")
-    testImplementation("io.modelcontextprotocol.sdk:mcp:1.1.0")
+    testImplementation("io.modelcontextprotocol.sdk:mcp:1.1.1")
     testImplementation("org.jetbrains.kotlinx:kotlinx-coroutines-test:1.10.2")
     testImplementation("io.orange-buffalo:testcontainers-playwright:0.12.0")
     testImplementation("org.testcontainers:testcontainers:2.0.4")
