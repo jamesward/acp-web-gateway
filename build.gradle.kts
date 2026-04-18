@@ -5,7 +5,7 @@ plugins {
     kotlin("plugin.power-assert") version "2.3.20" apply false
     kotlin("plugin.compose") version "2.3.20" apply false
     id("org.jetbrains.compose") version "1.11.0-alpha04" apply false
-    id("io.ktor.plugin") version "3.4.1" apply false
+    id("io.ktor.plugin") version "3.4.2" apply false
     id("dev.kilua") version "0.0.32" apply false
     id("com.google.devtools.ksp") version "2.3.6" apply false
     id("dev.kilua.rpc") version "0.0.43" apply false
